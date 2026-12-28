@@ -1,0 +1,49 @@
+#masroof-portfolio{position:fixed;inset:0;z-index:1000;overflow:auto;overscroll-behavior:contain;background:#f8fafc;color:#0f172a;font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);--pi-card:#fff;--pi-line:#e2e8f0;--pi-muted:#64748b;--pi-field:#f8fafc;--pi-green:#047857}
+.dark #masroof-portfolio{background:#020617;color:#f1f5f9;--pi-card:#0f172a;--pi-line:#334155;--pi-muted:#94a3b8;--pi-field:#1e293b;--pi-green:#6ee7b7}
+#masroof-portfolio{font-size:15px;line-height:1.55;--tone:#047857;--soft:#ecfdf5;--rule:#d1fae5}
+.dark #masroof-portfolio{--tone:#6ee7b7;--soft:#064e3b;--rule:#047857;color-scheme:dark}
+#masroof-portfolio *{box-sizing:border-box;min-width:0;overflow-wrap:anywhere}
+#masroof-portfolio .wrap{max-width:720px;margin:auto;padding:14px 16px 65px;display:grid;gap:14px}
+#masroof-portfolio header,#masroof-portfolio .line,#masroof-portfolio .buttons,#masroof-portfolio nav,#masroof-portfolio .allocation{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#masroof-portfolio h1,#masroof-portfolio h2{font:700 18px/1.55 Cairo,system-ui;margin:0}
+#masroof-portfolio h2{font-size:16px}
+#masroof-portfolio small,#masroof-portfolio .line span{color:var(--pi-muted);font-size:13px}
+#masroof-portfolio .line strong{text-align:end;font-weight:600}
+#masroof-portfolio .box,#masroof-portfolio .hero{display:grid;gap:12px;padding:17px;border-radius:19px;background:var(--pi-card);border:1px solid var(--pi-line)}
+#masroof-portfolio .hero{background:#065f46;color:white;border:0;gap:7px}
+#masroof-portfolio .hero small,#masroof-portfolio .hero span{color:#d1fae5}
+#masroof-portfolio .hero h2{font-size:26px;line-height:1.4;margin-bottom:7px}
+#masroof-portfolio button,#masroof-portfolio input,#masroof-portfolio select{min-height:46px;font:inherit;border-radius:13px;padding:9px 13px;background:var(--pi-card);border:1px solid var(--pi-line);color:inherit}
+#masroof-portfolio button{cursor:pointer;font-weight:600;touch-action:manipulation;transition:transform .12s}
+#masroof-portfolio button:active{transform:scale(.97);background:var(--soft);color:var(--tone)}
+#masroof-portfolio .buttons{flex-wrap:wrap;justify-content:start}
+#masroof-portfolio nav{overflow:auto;justify-content:start;scrollbar-width:none;gap:6px}
+#masroof-portfolio nav button{white-space:nowrap;flex:none;font-size:14px}
+#masroof-portfolio button.active,#masroof-portfolio button.primary{background:#047857;color:white;border-color:#047857}
+#masroof-portfolio .tiles,#masroof-portfolio .prices{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#masroof-portfolio .prices{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#masroof-portfolio .tile{text-align:start;padding:14px;border-radius:17px;font-size:14px}
+#masroof-portfolio .tile strong,#masroof-portfolio .tile small{display:block;margin-top:5px}
+#masroof-portfolio .tile strong{font-size:16px;color:var(--tone)}
+#masroof-portfolio .prices .tile{padding:10px 3px;background:var(--soft);border-color:var(--rule);text-align:center;font-size:13px}
+#masroof-portfolio .prices .tile strong{font-size:14px;margin:0 0 6px}
+#masroof-portfolio .prices .tile span{display:block;color:var(--tone);padding-top:8px}
+#masroof-portfolio i{display:inline-block;border-radius:50%;width:9px;height:9px;margin-inline-end:6px}
+#masroof-portfolio .ring{width:34%;max-width:155px;aspect-ratio:1;border-radius:50%;mask:radial-gradient(circle,transparent 45%,black 46%);-webkit-mask:radial-gradient(circle,transparent 45%,black 46%)}
+#masroof-portfolio .allocation>div:last-child{flex:1;display:grid;gap:5px}
+#masroof-portfolio label:not([hidden]){display:grid;gap:5px;font-size:14px}
+#masroof-portfolio input,#masroof-portfolio select{width:100%;font-size:16px;background:var(--pi-field)}
+#masroof-portfolio input[type=date]{appearance:none;-webkit-appearance:none}
+#masroof-portfolio .status,#masroof-portfolio a,#masroof-portfolio summary{color:var(--tone)}
+#masroof-portfolio .status:empty,#masroof-portfolio p:empty{display:none}
+#masroof-portfolio a{text-decoration:underline}
+#masroof-portfolio summary{cursor:pointer;padding:10px 0}
+#masroof-portfolio #err{color:#dc2626}
+#masroof-portfolio :focus-visible{outline:2px solid #10b981;outline-offset:2px}
+@media(max-width:380px){#masroof-portfolio .wrap{padding:10px 10px 55px}#masroof-portfolio .box{padding:12px}#masroof-portfolio h1{font-size:16px}#masroof-portfolio .tile{padding:10px}}
+#masroof-portfolio.masked input[type=number]:not(:focus){-webkit-text-security:disc;color:transparent;text-shadow:0 0 7px var(--pi-muted)}
+#masroof-portfolio .prices .tile{display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+#masroof-portfolio .buttons button{font-size:14px}
+#masroof-portfolio nav{flex-wrap:wrap;gap:6px}
+#masroof-portfolio nav button{flex:auto;font-size:13px;padding:7px 9px}
+#masroof-portfolio [data-act=privacy]::before{content:'';display:inline-block;width:16px;height:11px;border:1.6px solid currentColor;border-radius:70% 30%;transform:rotate(30deg);margin-inline-end:6px;background:radial-gradient(circle,currentColor 25%,transparent 28%)}

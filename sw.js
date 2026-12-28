@@ -77,11 +77,11 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
    * See https://goo.gl/S9QRab
    */
   workbox.precacheAndRoute([{
-    "url": "assets/investments.css",
-    "revision": "a69128714ab30f35dcb7d50bd5187b5a"
+    "url": "assets/portfolio-v2.css",
+    "revision": "ab63cd5febbb07f50af77e76b15337ed"
   }, {
-    "url": "assets/investments.js",
-    "revision": "3521934405acea386b92e897d59aa445"
+    "url": "assets/portfolio-v2.js",
+    "revision": "7924843646d422934bae6e83eeb34712"
   }, {
     "url": "registerSW.js",
     "revision": "04f0cea3b04b33a2b49b237343316b6f"
@@ -99,7 +99,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "4a2258b8c6857949eb37783c6e33a2c5"
   }, {
     "url": "index.html",
-    "revision": "71723f5d80399aac93522c1083e282bc"
+    "revision": "51b4b145b2e504b6035e285fac278827"
   }, {
     "url": "icon.svg",
     "revision": "83c53028e307795bfec216301866eca9"
@@ -110,7 +110,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "assets/index-BmtwqYcZ.css",
     "revision": null
   }, {
-    "url": "assets/index-portfolio-ca9fdf85cbea.js",
+    "url": "assets/index-portfolio-29ebd30bbccb.js",
     "revision": null
   }, {
     "url": "apple-touch-icon.png",
