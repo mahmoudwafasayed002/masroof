@@ -77,6 +77,12 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
    * See https://goo.gl/S9QRab
    */
   workbox.precacheAndRoute([{
+    "url": "assets/investments.css",
+    "revision": "a69128714ab30f35dcb7d50bd5187b5a"
+  }, {
+    "url": "assets/investments.js",
+    "revision": "3521934405acea386b92e897d59aa445"
+  }, {
     "url": "registerSW.js",
     "revision": "04f0cea3b04b33a2b49b237343316b6f"
   }, {
@@ -93,7 +99,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "4a2258b8c6857949eb37783c6e33a2c5"
   }, {
     "url": "index.html",
-    "revision": "855cd63924bab1e88909efbbc6aee69b"
+    "revision": "71723f5d80399aac93522c1083e282bc"
   }, {
     "url": "icon.svg",
     "revision": "83c53028e307795bfec216301866eca9"
@@ -104,7 +110,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "assets/index-BmtwqYcZ.css",
     "revision": null
   }, {
-    "url": "assets/index-38Ma_9Gl.js",
+    "url": "assets/index-portfolio-ca9fdf85cbea.js",
     "revision": null
   }, {
     "url": "apple-touch-icon.png",

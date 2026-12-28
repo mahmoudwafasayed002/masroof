@@ -1,0 +1,33 @@
+name: Update Egyptian gold prices
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/gold-prices.yml'
+      - 'scripts/update_gold.py'
+permissions:
+  contents: write
+concurrency:
+  group: masroof-gold-quotes
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download market updater from repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --retry 2 \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github.raw+json" \
+            "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/scripts/update_gold.py?ref=$GITHUB_SHA" \
+            -o update_gold.py
+      - name: Validate and publish market data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 update_gold.py

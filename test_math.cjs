@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+const {fresh,cents,val,annual,totals,record,valid}=require('./assets/investments.js');
+const s=fresh();const base={date:'2026-12-28',frequency:4,rent:0,rate:0,grams:0,karat:'21'};
+s.assets.push({...base,id:'safe',type:'safe',name:'SAFE',cost:cents(100000),value:cents(110000),rate:12},{...base,id:'cloud',type:'fund',name:'Cloud Sharia',cost:cents(2000),value:cents(2100)},{...base,id:'gold',type:'gold',name:'Gold',cost:cents(10000),value:0,grams:5},{...base,id:'rental',type:'rental',name:'Rent',cost:0,value:cents(200000),rent:cents(1000)},{...base,id:'debt',type:'debt',name:'Debt',cost:0,value:cents(5000)});
+assert.equal(totals(s).missing,1);s.quotes['21']={price:cents(6000),date:new Date().toISOString()};
+assert.equal(val(s.assets[2],s),cents(30000));assert.equal(annual(s.assets[0]),cents(12000));assert.equal(annual(s.assets[0])/4,cents(3000));assert.equal(totals(s).expected,cents(24000));assert.equal(totals(s).net,cents(337100));
+record(s,'safe',cents(3000),'cloud','2026-12-28');assert.equal(s.assets[0].value,cents(110000));assert.equal(s.assets[1].value,cents(5100));assert.equal(s.assets[1].cost,cents(5000));assert.equal(totals(s).actual,cents(3000));assert.equal(totals(s).net,cents(340100));assert.throws(()=>record(s,'cloud',100,'cloud','2026-12-28'));assert.throws(()=>cents(-1));assert.doesNotThrow(()=>valid(s));assert.throws(()=>valid({...s,goal:-1}));console.log('15 financial and validation assertions passed');
+const {parseQuote}=require('./assets/investments.js');
+const clock=Date.parse('2026-12-28T11:15:00Z');
+const market={source:'Qintar (قنطار)',currency:'EGP',unit:'gram',updated_at:'2026-12-28T11:00:39.757Z',prices:{18:{buy:4787,sell:4804},21:{buy:5605,sell:5625},24:{buy:6405.57,sell:6428.57}}};
+const q=parseQuote(market,clock);assert.equal(q[21].price,560500);
+assert.throws(()=>parseQuote({...market,updated_at:'2020-01-01'},clock));
+assert.throws(()=>parseQuote({...market,currency:'USD'},clock));
+assert.throws(()=>parseQuote({...market,prices:{...market.prices,21:{buy:100,sell:50}}},clock));
+assert.throws(()=>parseQuote({...market,prices:{...market.prices,21:{buy:20,sell:21}}},clock));
+console.log('5 automated gold-price assertions passed');
