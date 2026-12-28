@@ -80,8 +80,8 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "assets/portfolio-v2.css",
     "revision": "ab63cd5febbb07f50af77e76b15337ed"
   }, {
-    "url": "assets/portfolio-v3.js",
-    "revision": "df72e8c14a2ff081a1f21883f0221d54"
+    "url": "assets/portfolio-v4.js",
+    "revision": "a1c5ce0f0621db4d04c95de988af6ad7"
   }, {
     "url": "registerSW.js",
     "revision": "04f0cea3b04b33a2b49b237343316b6f"
@@ -99,7 +99,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "4a2258b8c6857949eb37783c6e33a2c5"
   }, {
     "url": "index.html",
-    "revision": "36f912c7d087dc549a6dd66d735c5fd2"
+    "revision": "f730323ed2dbfc78523711b080e9eff9"
   }, {
     "url": "icon.svg",
     "revision": "83c53028e307795bfec216301866eca9"
