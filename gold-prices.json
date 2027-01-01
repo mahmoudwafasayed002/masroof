@@ -2,8 +2,8 @@
   "currency": "EGP",
   "prices": {
     "18": {
-      "buy": 4729,
-      "sell": 4746
+      "buy": 4749,
+      "sell": 4766
     },
     "21": {
       "buy": 5560,
@@ -17,5 +17,5 @@
   "source": "Qintar (قنطار)",
   "source_url": "https://qintar.app",
   "unit": "gram",
-  "updated_at": "2027-01-01T06:00:20.161000+00:00"
+  "updated_at": "2027-01-01T07:30:14.324000+00:00"
 }
