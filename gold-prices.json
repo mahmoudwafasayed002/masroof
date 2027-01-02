@@ -6,16 +6,16 @@
       "sell": 4821
     },
     "21": {
-      "buy": 5600,
+      "buy": 5590,
       "sell": 5630
     },
     "24": {
-      "buy": 6405,
+      "buy": 6393.29,
       "sell": 6439
     }
   },
   "source": "Qintar (قنطار)",
   "source_url": "https://qintar.app",
   "unit": "gram",
-  "updated_at": "2027-01-02T20:30:22.756000+00:00"
+  "updated_at": "2027-01-02T21:00:23.250000+00:00"
 }
